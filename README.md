@@ -97,12 +97,44 @@ Sinh vien: Dang Dinh Lam - MSSV: 2071020114 - Lop: 20-04
 - Input: R = 100, E = 5, S = 3
 - Output: So cay nho la: 30
 
-### Cach bien dich va chay
+### Mã nguồn
 
+```cpp
+#include <iostream>
+using namespace std;
+int main()
+{
+    /*
+    Phân tích bài toán cần làm rõ:
+    -Input là gì?
+    -Output là gì?
+    -Process các bước thực hiện?
+
+     Input: 100 (chiều dài hàng R), 5 (khoảng trống cụm cuối E), 3 (khoảng cách dây leo S)
+     Output: tính số cây nho phù hợp trong hàng và gán cho biến V
+     Process:
+      B1: Khai báo biến R, E, S, V
+      B2: Gán giá trị cho R, E, S
+      B3: Tính V = (R - 2*E) / S
+      B4: In kết quả ra màn hình
+    */
+    // B1 + B2: Khai báo biến và gán giá trị cho R, E, S
+    double R = 100,
+           E = 5,
+           S = 3;
+    int V;
+    // B3: Tính số cây nho gán cho V
+    V = (R - 2 * E) / S;
+    // B4: In kết quả ra màn hình
+    cout << "Số cây nho phù hợp trong hàng là: " << V << endl;
+    return 0;
+}
 ```
-g++ C2B2.cpp -o trongnho
-./trongnho
-```
+
+### Kết quả
+
+Tính tay: (100 - 2 × 5) / 3 = 90 / 3 = 30 cây.
+
 
 ### Ket qua chay
 
